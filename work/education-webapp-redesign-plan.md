@@ -17,7 +17,7 @@
 - 롤백: 보존 컴포넌트 복원, 이번 업데이트 내역과 새 이미지 참조만 제거.
 
 ## 스킬 실행
-- 2026-09-15 사전 로드: impeccable, ui-ux-pro-max, redesign-existing-projects는 /Users/kimhongnyeon/.agents/skills/<name>/SKILL.md, imagegen은 /Users/kimhongnyeon/.codex/skills/.system/imagegen/SKILL.md. 모두 available. Stage0 exit 0.
+- 2026-09-15 사전 로드: impeccable, ui-ux-pro-max, redesign-existing-projects는 ~/.agents/skills/<name>/SKILL.md, imagegen은 ~/.codex/skills/.system/imagegen/SKILL.md. 모두 available. Stage0 exit 0.
 - impeccable context는 로컬 캐시 권한으로 실패, 직접 코드/문서 감사로 대체하고 정식 도구 감사 통과라 주장하지 않는다.
 - UIUX runtime-cli success / MASTER 존재. 검색의 아동용 폰트·인디고·마케팅 레이아웃은 중고등 시뮬레이션 및 좁은 요청과 맞지 않아 미채택. 기존 sky/slate 한국어 시스템 글꼴과 라이트 UI 유지. 이미지의 부드러운 입체 표현만 참고.
 - 구현·생성·검증은 gpt-5.6-luna에 위임. 상위는 계획과 결과 리뷰.
